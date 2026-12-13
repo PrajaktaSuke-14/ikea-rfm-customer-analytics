@@ -1,4 +1,4 @@
-# ikea-rfm-customer-analytics
+# Ikea-RFM-Customer-Analytics
 
 **Designed By:** Prajakta Suke
 
